@@ -7,9 +7,8 @@ This document will give a clear set of guidelines for each developer to follow i
 All variable names will be done with camelCase.
 
 All opening and closing statements will be directly followed by {.
-`if(a>b){
 
-}`
+
 
 Each php file if needed will have html with embedded php.
 Html markup can be echoed out as a string by php but it is more difficult for finding errors in the markup.
