@@ -2,3 +2,6 @@
 
 * https://blackrockdigital.github.io/startbootstrap-blog-post/#
 A possible single event/band/venu page.
+
+* https://blackrockdigital.github.io/startbootstrap-blog-home/
+A possible home page.
