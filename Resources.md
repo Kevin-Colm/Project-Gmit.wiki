@@ -9,3 +9,6 @@ A possible home page.
 
 * https://stackoverflow.com/questions/27314484/how-to-load-popup-using-ajax-in-php
 Potential pop-up solution for the login
+
+* https://bootsnipp.com/snippets/pr4eD
+Register page to be adapted for our project
