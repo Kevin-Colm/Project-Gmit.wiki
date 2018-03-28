@@ -12,3 +12,6 @@ Potential pop-up solution for the login
 
 * https://bootsnipp.com/snippets/pr4eD
 Register page to be adapted for our project
+
+* https://stackoverflow.com/questions/22113102/logged-in-user-accessing-other-users-profiles
+Potential answer for viewing other users profiles
