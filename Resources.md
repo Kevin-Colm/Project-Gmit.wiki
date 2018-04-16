@@ -18,3 +18,4 @@ Potential answer for viewing other users profiles
 
 * [Getting the user id and binding ti to the URL to display The user page.](https://stackoverflow.com/questions/14774145/get-an-id-then-put-it-into-a-href)
 * [ How to Import and Export a MySQL database using HeidiSQL](https://support.appliedi.net/kb/a1034/how-to-import-and-export-a-mysql-database-using-heidisql.aspx)
+* [Bootstrap Jumbotron and Page Header](https://www.w3schools.com/bootstrap4/bootstrap_jumbotron.asp)
