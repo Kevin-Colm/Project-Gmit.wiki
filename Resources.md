@@ -1,4 +1,4 @@
-* https://bootsnipp.com/snippets/featured/uber-like-rating 
+[ How to Import and Export a MySQL database using HeidiSQL](https://support.appliedi.net/kb/a1034/how-to-import-and-export-a-mysql-database-using-heidisql.aspx)* https://bootsnipp.com/snippets/featured/uber-like-rating 
 Looking at potential bootstrap snippets we could integrate into our project. In this case the rating system for bands and venues.
 
 * https://blackrockdigital.github.io/startbootstrap-blog-post/#
