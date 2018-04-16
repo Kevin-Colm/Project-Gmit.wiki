@@ -16,4 +16,4 @@ Register page to be adapted for our project
 * https://stackoverflow.com/questions/22113102/logged-in-user-accessing-other-users-profiles
 Potential answer for viewing other users profiles
 
-[Getting the user id and binding ti to the URL to display The user page.](https://stackoverflow.com/questions/14774145/get-an-id-then-put-it-into-a-href)
+*[Getting the user id and binding ti to the URL to display The user page.](https://stackoverflow.com/questions/14774145/get-an-id-then-put-it-into-a-href)
