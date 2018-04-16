@@ -1,6 +1,5 @@
-This is the technologies used page.
-
-netbeans:
+# IDE Used.
+The IDE we chose to use for this project is Netbeans.
 
 Hedi Sql:
 
