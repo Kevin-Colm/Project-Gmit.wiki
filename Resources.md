@@ -20,3 +20,4 @@ Potential answer for viewing other users profiles
 * [ How to Import and Export a MySQL database using HeidiSQL](https://support.appliedi.net/kb/a1034/how-to-import-and-export-a-mysql-database-using-heidisql.aspx)
 * [Bootstrap Jumbotron and Page Header](https://www.w3schools.com/bootstrap4/bootstrap_jumbotron.asp)
 * [Bootstrap 3 - jumbotron background image effect](https://stackoverflow.com/questions/20914711/bootstrap-3-jumbotron-background-image-effect)
+* [Connect to database php](https://www.w3schools.com/php/php_mysql_connect.asp)
