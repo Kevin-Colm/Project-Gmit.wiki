@@ -21,3 +21,5 @@ Potential answer for viewing other users profiles
 * [Bootstrap Jumbotron and Page Header](https://www.w3schools.com/bootstrap4/bootstrap_jumbotron.asp)
 * [Bootstrap 3 - jumbotron background image effect](https://stackoverflow.com/questions/20914711/bootstrap-3-jumbotron-background-image-effect)
 * [Connect to database php](https://www.w3schools.com/php/php_mysql_connect.asp)
+
+* [Star rating with css ](http://www.goldenstag.net/webdev/star_rating.php)
