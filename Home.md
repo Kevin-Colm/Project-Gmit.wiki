@@ -1,5 +1,7 @@
 # Welcome to the Project-Gmit wiki (GigGuide..)!
-For our Project we are have decided to build an event guide that will provide three different type of user a different type of experience depending on what type of user they register as.
+For our Project we are have decided to build an event guide that will provide three different type of user a different type of experience depending on what type of user they register as. 
+
+There is a live version of the website available hosted on the google cloud services, for security reasons we will not link it here but it is available on request.
 
 ***
 ## Venue
