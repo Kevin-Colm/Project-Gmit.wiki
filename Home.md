@@ -3,7 +3,7 @@ For our Project we are have decided to build an event guide that will provide th
 
 There is a live version of the website available hosted on the google cloud services, for security reasons we will not link it here but it is available on request.
 
-Below is the video describing our project:
+Below is the video describing our project(Click on the image):
 [![Video](https://github.com/Kevin-Colm/Project-Gmit/blob/master/WikiImages/Thumbnail.jpg)](https://www.youtube.com/watch?v=cOFt0mJLQdg&feature=youtu.be)
 
 ***
