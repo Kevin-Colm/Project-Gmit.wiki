@@ -7,4 +7,4 @@ We figured out that a link table of usertype with the three different types of u
 # Second Draft of database.
 ![DatabaseVersion2](https://github.com/Kevin-Colm/Project-Gmit/blob/master/WikiImages/databaseV2.png)
 # Third draft of database with comments table added.
-![DatabaseVersion3](https://github.com/Kevin-Colm/Project-Gmit/blob/master/WikiImages/databaseV3.png)
+![DatabaseVersion3](https://github.com/Kevin-Colm/Project-Gmit/blob/master/WikiImages/dataBaseV3.png)
