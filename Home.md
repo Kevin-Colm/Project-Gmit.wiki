@@ -17,11 +17,15 @@ A Band can register with the system by adding a profile picture name and Biograp
 When submitted this data becomes available for a venue should they be playing there.
 ## Customer
 A customer when registered can update there profile by adding a picture there name and description about themselves.
-A customer is also the only person who can leave a rating for past gigs that have occurred. They can rate the band and the venue for that particular event.
+A customer is also the only person who can leave a rating for past gigs that have occurred. They can rate a band or a venue for that particular event.
 Only past events can be rated by the customer.
 The customer can only vote once for each band and venue for the particular event.
+In addition the customer can leave a comment for past events.
+##Comments
+When the comment for the event has been submitted it is displayed at the bottom of the event page.
+The customers image, date the comment has been submitted and comment are displayed on the screen.
 ## Ratings
-The ratings system gets each rating from the customer and applies an average score from the total ratings cast toe band/venue.
+The ratings system gets each rating from the customer and applies an average score from the total ratings cast to band/venue.
 This data can be used to display the top three rated bands/venues on the home page.
 ## Ratings Display
 Within each single of a band or venue the rating is also displayed in the header of their page.
