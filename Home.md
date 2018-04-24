@@ -3,10 +3,11 @@ For our Project we are have decided to build an event guide that will provide th
 
 There is a live version of the website available hosted on the google cloud services, for security reasons we will not link it here but it is available on request.
 
-Below is the video describing our project(Click on the image):
+## Below is the video describing our project(Click on the image):
 [![Video](https://github.com/Kevin-Colm/Project-Gmit/blob/master/WikiImages/Thumbnail.jpg)](https://www.youtube.com/watch?v=cOFt0mJLQdg&feature=youtu.be)
 
 ***
+
 ## Venue
 A Venue can update their personal profile and add an event for their venue.
 When adding an event hey choose from a list of Bands that have registered with the system.
@@ -21,7 +22,7 @@ A customer is also the only person who can leave a rating for past gigs that hav
 Only past events can be rated by the customer.
 The customer can only vote once for each band and venue for the particular event.
 In addition the customer can leave a comment for past events.
-##Comments
+## Comments
 When the comment for the event has been submitted it is displayed at the bottom of the event page.
 The customers image, date the comment has been submitted and comment are displayed on the screen.
 ## Ratings
