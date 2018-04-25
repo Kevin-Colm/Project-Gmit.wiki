@@ -1,5 +1,5 @@
 # Google Cloud Vm
-We had firsT thought about using PagodaBox of Heroku to deploy our app to live test environment but after many hours there was a major problem with both platforms in exporting the database to their servers.
+We had first thought about using PagodaBox of Heroku to deploy our app to live test environment but after many hours there was a major problem with both platforms in exporting the database to their servers.
 A static web page was displaying perfectly but when the database came into the picture it failed to load.
 We tried many different suggested ways of getting the database to migrate to Pagodabox but the problem was php v 7 has not been fully implemented to their servers yet.
 
