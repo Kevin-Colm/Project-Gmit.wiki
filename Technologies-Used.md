@@ -7,8 +7,8 @@ The PHP files are stored on a server, when a request is made client side for a p
 If any database queries in the php file requested by the client, the server connects to the database retrieves the requested information then binds the query to parameters that have been set.
 These parameters are then echoed as literal text usually held within html markup and sent back out to the browser as a response.
 
-# WAMP Server
-WAMP was used as the server for this project.
+# Apache Server
+Apache was used as the server for this project.
 The project files are held within the (www folder) this is then accessed through the browser by http://localhost/Project-GMIT/.
 This will launch the home page.
 WAMP server has mySql and a php 7 interpreter on install so we could start developing straight away with little configuration needed.
