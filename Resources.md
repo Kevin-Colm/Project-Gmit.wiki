@@ -24,3 +24,4 @@ Potential answer for viewing other users profiles
 
 * [Star rating with css ](http://www.goldenstag.net/webdev/star_rating.php)
 * [Htaccess genetator for 404 handling and index server file view restriction. ](http://beamusup.com/generate-htaccess)
+* [For escaping apostrophes input from from to database](http://php.net/manual/en/function.mysql-real-escape-string.php)
