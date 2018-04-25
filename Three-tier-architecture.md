@@ -1,0 +1,1 @@
+Below is a diagram of the architecture used for this application.
