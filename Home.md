@@ -24,7 +24,8 @@ The customer can only vote once for each band and venue for the particular event
 In addition the customer can leave a comment for past events.
 ## Comments
 When the comment for the event has been submitted it is displayed at the bottom of the event page.
-The customers image, date the comment has been submitted and comment are displayed on the screen.
+The customers image, date the comment has been submitted and comment are all displayed on the screen.
+In addition the rating left by the customer for the band and venue (if any) will also be displayed within the customers comment window.
 ## Ratings
 The ratings system gets each rating from the customer and applies an average score from the total ratings cast to band/venue.
 This data can be used to display the top three rated bands/venues on the home page.
