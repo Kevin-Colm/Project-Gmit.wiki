@@ -23,3 +23,4 @@ Potential answer for viewing other users profiles
 * [Connect to database php](https://www.w3schools.com/php/php_mysql_connect.asp)
 
 * [Star rating with css ](http://www.goldenstag.net/webdev/star_rating.php)
+* [Htaccess genetator for 404 handling and index server file view restriction. ](http://beamusup.com/generate-htaccess)
