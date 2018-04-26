@@ -8,3 +8,4 @@ After this we decided to go with having a the project repository and wamp server
 We set up the ini config file to allow all incoming connections to the server so the application can be used as a deployed test environment.
 The server is only turned on when we are testing any new functionality that has been added.
  
+* [Click here for a demo of our live site](http://35.227.110.232/project-gmit/)
