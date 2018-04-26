@@ -26,3 +26,5 @@ Potential answer for viewing other users profiles
 * [Htaccess genetator for 404 handling and index server file view restriction. ](http://beamusup.com/generate-htaccess)
 * [For escaping apostrophes input from from to database](http://php.net/manual/en/function.mysql-real-escape-string.php)
 * [Connect NetBeans to github.](https://netbeans.org/kb/docs/ide/git.html)
+* [creating new comments section](https://bootdey.com/snippets/view/Social-post#css)
+* [css Media Queries](https://www.w3schools.com/css/css_rwd_mediaqueries.asp)
